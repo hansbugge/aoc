@@ -34,7 +34,6 @@
         key-fn #(or (sorting-values %) (throw (ex-info "invalid input" {:input input :element %})))]
     (sort-by key-fn input)))
 
-
 (defn part-2 [input]
   (part-1 (rearrange input)))
 
