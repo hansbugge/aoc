@@ -109,7 +109,7 @@
 
     (count (for [[^long x ^long y :as p] ps
                  :let [x-max (dec (- height x))
-                       y-max (dec (- width x))]
+                       y-max (dec (- width y))]
                  es (take y-max (iterate #(conj % :e) [:e]))
                  ss (take x-max (iterate #(conj % :s) []))
                  :let [path (into es ss)]
@@ -121,6 +121,6 @@
   ;; => 4
   (part-2 test-input-2)
   ;; => 6
-  (part-2 input)
+  (time (part-2 input))
   ;; => 1929
   )
