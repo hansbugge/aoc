@@ -2,6 +2,7 @@
  :deps  {org.clojure/clojure {:mvn/version "1.12.0"}
 
          babashka/fs {:mvn/version "0.5.22"}
+         better-cond/better-cond {:mvn/version "2.1.5"}
          com.clojure-goes-fast/clj-async-profiler {:mvn/version "1.4.0"}
          engelberg/data.union-find {:mvn/version "1.0.0"}
          net.cgrand/xforms {:mvn/version "0.19.6"}
